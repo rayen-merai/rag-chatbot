@@ -1,3 +1,6 @@
 venv/
-venv/
-db/
+.env
+chroma_db/
+__pycache__/
+data/text/
+data/*quality_report.csv

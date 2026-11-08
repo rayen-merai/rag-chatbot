@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#0284C7"
+backgroundColor = "#E0F2FE"
+secondaryBackgroundColor = "#BAE6FD"
+textColor = "#0C2D48"
+borderColor = "#7DD3FC"
+font = "Pixelify Sans"
+
+[theme.sidebar]
+backgroundColor = "#E0F2FE"
+secondaryBackgroundColor = "#BAE6FD"
+textColor = "#0C2D48"
+
+[client]
+toolbarMode = "minimal"
